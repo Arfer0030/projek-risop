@@ -1,0 +1,4 @@
+batch,task_id,task_length_mi,vm_id,vm_index,vm_mips,q_before_mi,completion_time_sec,exec_time_sec
+1,C0,40000.0,VM1,0,400.0,0.0,100.0,100.0
+1,C1,80000.0,VM3,2,500.0,0.0,160.0,160.0
+1,C2,120000.0,VM2,1,1000.0,0.0,120.0,120.0

@@ -1,0 +1,4 @@
+algorithm,total_proc_time_rounded_s,total_proc_time_exact_s,makespan_s,throughput_mips,vmud
+Dynamic Hungarian (LBCC-Hung),3201,3201.9285,200.0,9100.0,0.140893
+Min-Min,1334,1334.8436,393.3333,4627.1186,0.288536
+FCFS,7356,7357.556,2000.0,910.0,0.249293
